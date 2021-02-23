@@ -13,6 +13,4 @@ Note: Currently this is an experimental package.
 ## Roadmap to the next release
 
 * Release of [KOMA-Script 3.33](https://komascript.de/releasesvn)
-* Add general feature to pass currently unknown options to `fancyhdr`.
-* Add general feature to pass currently unknown options to `scrlayer`.
 * Write real user guide in English and German.
