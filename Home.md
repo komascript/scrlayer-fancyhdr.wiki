@@ -6,11 +6,15 @@ Note: Currently this is an experimental package.
 
 ## Supported package versions
 
-* `fancyhdr` 3 is fully supported
+* `fancyhdr` 3 is fully supported.
 * Successful tests have been done with `fancyhdr` 4.0.1.
-* `scrlayer` 3.33 is needed (which has not been releases officially, but is available as part of [KOMA-Script pre-releases](https://komascript.de/current))
+* `scrlayer` 3.33 is needed (which has been released officially and is [available as part of KOMA-Script 3.33](https://komascript.de/release3.33) also [on CTAN](https://www.ctan.org/pkg/scrlayer)).
 
-## Roadmap to the next release
+## Releases
 
-* Release of [KOMA-Script 3.33](https://komascript.de/releasesvn)
-* Write real user guide in English and German.
+* [2021-03-17 v0.2 available on CTAN](https://www.ctan.org/pkg/scrlayer-fancyhdr)
+
+## Roadmap to next release
+
+* Fix of all [known issues](https://github.com/komascript/scrlayer-fancyhdr/issues).
+* Translate the English user guide into German.
